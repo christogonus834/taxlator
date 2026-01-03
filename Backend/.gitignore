@@ -1,0 +1,12 @@
+.env
+node.modules/
+dist/
+.DS_Store
+npm-debug.log
+.history/
+coverage/
+logs/
+node_modules/
+npm-debug.log*
+yarn-error.log*
+build/
